@@ -1,0 +1,3 @@
+Engineering is the application of science and mathematics to solve problems.
+Mechanical systems require precise calculations for gear design and force analysis.
+Python makes data processing much faster and cleaner than manual calculations.

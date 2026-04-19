@@ -1,0 +1,6 @@
+Student: 2025-0268 (Michael Jay Burce)
+Original File: file1.txt
+Timestamp: 20260419_185509
+File Size: 241 bytes
+Backup Path: C:\Users\MJ\Desktop\Lab1_Git_Burce\Lab5_Burce_Activity5\Lab5_Additional_Exercises\backup_2025-0268\file1_2025-0268_20260419_185509.txt
+----------------------------------------

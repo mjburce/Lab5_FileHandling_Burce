@@ -1,0 +1,5 @@
+This is a test file for my Activity 5.
+The program should count these words and lines.
+It ignores empty lines like the one below.
+
+Hopefully, this helps me understand file processing better.
